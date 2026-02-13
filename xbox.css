@@ -1,0 +1,121 @@
+*{
+    margin: 0%;
+}
+.navbar-brand{
+    color: darkgreen;
+    font-weight: bold;
+    font-size: 30px;
+margin-left: 60px;
+}
+.headlogo{
+    position: absolute;
+    left: 30px;
+}
+ul.navbar-nav li.nav-item a{
+    font-size: 20px;
+    color: darkgreen;
+    margin-left: 10px;
+
+}
+.nav-item1{
+        font-size: 20px;
+}
+.navsearch{
+    text-align: center;
+    padding-top: 10px;
+}
+li.nav-cart{
+  margin-left: 750px;
+}
+
+.searchbar{
+    display: inline-block;
+    width: 40%;
+    text-align: center;
+    border-radius: 20px;
+    border-color: darkgreen;
+    position: relative;
+    left: 40px;
+}
+.searchbtn{
+    width: 10%;
+        border-radius: 20px;
+    border-color: darkgreen;
+    background-color: greenyellow;
+}
+.container-logos{
+    margin-top: 40px;
+    display: inline;
+    padding: 40px
+}
+.content{
+    margin: 30px;
+    padding: 20px;
+    cursor: grab;
+}
+.content:hover{
+ box-shadow: 0px 0px 40px rgba(0, 0, 0, .1);
+}
+.card-title{
+    text-align: center;
+    padding: 30px;
+font-size: 70px;
+color: black;
+}
+.card-text{
+        text-align: center;
+    padding: 10px;
+font-size: 40px;
+font-weight: bolder;
+color: white;
+z-index: 1;
+}
+.bgimg1{
+    height: 700px;
+}
+.gamecars{
+    width: 70%;
+    margin: 50px;
+    padding: 10px;
+}
+.card:hover{
+    box-shadow: 0px 0px 40px green;
+}
+.gamepass{
+    background-image: url(bgmk.jpg);
+    height: 500px;
+}
+.hpass h5{
+    font-size: 70px;
+    margin-top: 200px;
+    float: left;
+    color: darkgreen;
+}
+.hpass p{
+       font-size: 30px;
+    margin-top: 30px;
+    width: 50%;
+    color: darkgreen; 
+}
+.passbtn{
+float: left;
+margin-left: 200px;
+border-radius: 10px;
+box-sizing: 30px;
+background-color: darkgreen;
+}
+.prebtn{
+    border-radius: 10px;
+box-sizing: 30px;
+background-color: darkgreen;
+}
+.gamepr{
+background-color: #f9f9f9;
+}
+.box{
+    margin: 10px;
+   
+}
+.nxt{
+    color: white;
+}

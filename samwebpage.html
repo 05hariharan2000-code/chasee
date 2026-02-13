@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sampleEcom</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="xbox.css">
+</head>
+
+<body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">X-BOX</a>
+            <img class="headlogo" src="xboxlogo.png" alt="" width="30" height="24">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Game pass</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            My library
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"> favourites</a></li>
+                            <li><a class="dropdown-item" href="#">Downloaded</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">settings</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item1">
+                        <a class="nav-link disabled" aria-disabled="true">updates</a>
+                    </li>
+                    <li class="nav-cart">
+                        <a class="nav-link" href="#">cart <i><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                    height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-shopping-cart-icon lucide-shopping-cart">
+                                    <circle cx="8" cy="21" r="1" />
+                                    <circle cx="19" cy="21" r="1" />
+                                    <path
+                                        d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                                </svg></i></a>
+                    </li>
+                    <li class="nav-signin">
+                        <a class="nav-link" href="#">Sign In <i><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                    height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-circle-user-icon lucide-circle-user">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <circle cx="12" cy="10" r="3" />
+                                    <path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662" />
+                                </svg></i></a>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <form class="navsearch" role="search">
+        <input class="searchbar me-2" type="search" placeholder="search for games,add-on and more"
+            aria-label="Search" />
+        <button class="searchbtn" type="submit">Search</button>
+    </form>
+    <br>
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="carsoul2.png" class="d-block w-100" alt="slidesimg">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="caraousal1.png" class="d-block w-100" alt="slidesimg">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="caraousal3.png" class="d-block w-100" alt="slidesimg">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <br>
+    <div class="container-logos">
+        <div class="row justify-content-md-center">
+            <div class="col-md-auto">
+                <div class="content p-3 border bg-light">
+                    <img class="logo3" src="gpass.png" class="rounded-circle" alt="gamlogos">
+                    <h5>GAME PASS</h5>
+                </div>
+            </div>
+            <div class="col-md-auto">
+                <div class="content p-3 border bg-light">
+                    <img class="logo3" src="devices.png" class="rounded-circle" alt="gamlogos">
+                    <h5>DEVICES</h5>
+                </div>
+            </div>
+            <div class="col-md-auto">
+                <div class="content p-3 border bg-light">
+                    <img class="logo3" src="accessories.png" class="rounded-circle" alt="gamlogos">
+                    <h5>ACCESSORIES</h5>
+                </div>
+            </div>
+            <div class="col-md-auto">
+                <div class=" content p-3 border bg-light">
+                    <img class="logo3" src="deals.png" class="rounded-circle" alt="gamlogos">
+                    <h5>DEALS</h5>
+                </div>
+            </div>
+            <br>
+            <div class="card text-bg-dark">
+                <img class="bgimg1" src="100pls2.avif" class="card-img" alt="Picture">
+                <div class="card-img-overlay d-flex flex-column justify-content-center">
+                    <h5 class="card-title text-center">1000+ games with Xbox Play Anywhere</h5>
+                    <p class="card-text text-center">Buy once, play across PC, Xbox consoles and supported gaming
+                        handhelds.</p>
+                </div>
+            </div>
+            <br>
+            <div class="gamecars">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="robolox.jpg" class="card-img-top" alt="gamecard">
+                            <div class="gcard-body">
+                                <h5 class="gcard-title">ROBOLOX - windows</h5>
+                                <p class="gcard-text">robolox corp.inc</p>
+                                <p class="gcard-subtext">free</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="minecraft.jpg" class="card-img-top" alt="gamecard">
+                            <div class="gcard-body">
+                                <h5 class="gcard-title">MINECRAFT-jave edidion</h5>
+                                <p class="gcard-text">minecraft studio</p>
+                                <p class="gcard-subtext">$200</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="fortnite.jpg" class="card-img-top" alt="gamecard">
+                            <div class="gcard-body">
+                                <h5 class="gcard-title">fortnite</h5>
+                                <p class="gcard-text">epic games.inc</p>
+                                <p class="gcard-subtext">free</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="rdr2img.jpg" class="card-img-top" alt="gamecard">
+                            <div class="gcard-body">
+                                <h5 class="gcard-title">READ DEAD REDEMPTION 2</h5>
+                                <p class="gcard-text">rockstar.inc</p>
+                                <p class="gcard-subtext">$200</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="lastofus.jpg" class="card-img-top" alt="gamecard">
+                            <div class="gcard-body">
+                                <h5 class="gcard-title">LAST of US </h5>
+                                <p class="gcard-text">DGAMERS.INC</p>
+                                <p class="gcard-subtext">$150</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="gta6img.jpg" class="card-img-top" alt="gamecard">
+                            <div class="gcard-body">
+                                <h5 class="gcard-title">Grand theif auto 6 <span class="badge bg-secondary">New</span>
+                                </h5>
+                                <p class="gcard-text">rockstar.inc</p>
+                                <p class="gcard-subtext">$1000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <section class="gamepass">
+        <div class="container">
+            <div class="row">
+                <div class="hpass col-sm-12 text-center">
+                    <h5>X-BOX GAME PASS</h5>
+                    <P>play mortal kommbat1 with game pass preimium and ultimate</P>
+                    <button type="button" class=" passbtn">Join game pass ></button>
+                </div>
+    </section>
+    <br>
+    <section class="gamepre">
+        <div class="container overflow-hidden">
+            <div class="box row gy-5">
+                <div class="col-4">
+                    <div class="box p-3 border">
+                        <h4>ESSENTIAL</h4>
+                        <ul class="plists">
+                                <li>Get your first month for ₹99,
+                                    then <b>₹499/month1</b></li>
+                            <li> <button type="button" class=" prebtn"> select ></button></li>
+                            <li>Subscription continues automatically.
+                                See <a href="#">terms</a></li>
+                        </ul>
+                        <br>
+                        <ul class="plists2">
+                            <li>50+ games on Xbox console, PC and supported devices</li>
+                            <li>Stream games, including select games you already own</li>
+                        <li>Online console multiplayer</li>
+                        <li>Benefits for games like League of Legends and Call of Duty: Warzone</li>
+                        </ul>
+                    </div>
+                </div>
+               <div class="col-4">
+                    <div class="box p-3 border">
+                        <h4>premium</h4>
+                        <ul class="plists">
+                                <li>Get your first month for ₹99,
+                                    then <b>₹499/month1</b></li>
+                            <li> <button type="button" class=" prebtn"> select ></button></li>
+                            <li>Subscription continues automatically.
+                                See <a href="#">terms</a></li>
+                        </ul>
+                        <br>
+                        <ul class="plists2">
+                            <li>50+ games on Xbox console, PC and supported devices</li>
+                            <li>Stream games, including select games you already own</li>
+                        <li>Online console multiplayer</li>
+                        <li>Benefits for games like League of Legends and Call of Duty: Warzone</li>
+                        </ul>
+                    </div>
+                </div>
+               <div class="col-4">
+                    <div class="box p-3 border">
+                        <h4>ultimate</h4>
+                        <ul class="plists">
+                                <li>Get your first month for ₹99,
+                                    then <b>₹499/month1</b></li>
+                            <li> <button type="button" class=" prebtn"> select ></button></li>
+                            <li>Subscription continues automatically.
+                                See <a href="#">terms</a></li>
+                        </ul>
+                        <br>
+                        <ul class="plists2">
+                            <li>50+ games on Xbox console, PC and supported devices</li>
+                            <li>Stream games, including select games you already own</li>
+                        <li>Online console multiplayer</li>
+                        <li>Benefits for games like League of Legends and Call of Duty: Warzone</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </section>
+<!-- Footer -->
+<footer class="bg-dark text-light pt-4 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">X Box</h5>
+        <p class="small">
+          We build modern, responsive web experiences using Bootstrap and CSS.
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-light text-decoration-none">About</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Services</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Contact</h5>
+        <p class="small mb-1">📍 Chennai, India</p>
+        <p class="small mb-1">📧 info@xbox.com</p>
+        <p class="small">📞 +91 98765 43210</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center pb-3 small">
+      © 2026 X Box. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>
